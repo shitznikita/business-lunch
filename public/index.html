@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бизнес-ланчи</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>Бизнес-ланчи</h1>
+      <p>Личный кабинет администратора ресторана</p>
+    </div>
+    <button id="add-menu" class="primary">Добавить меню</button>
+  </header>
+
+  <p id="page-error" class="warning" role="alert" hidden></p>
+
+  <main>
+    <section aria-labelledby="menus-title">
+      <h2 id="menus-title">Варианты меню</h2>
+      <div id="menus"></div>
+    </section>
+
+    <aside aria-labelledby="dishes-title">
+      <div class="section-header">
+        <h2 id="dishes-title">Номенклатура</h2>
+        <button id="add-dish">Добавить блюдо</button>
+      </div>
+      <div id="dishes"></div>
+    </aside>
+  </main>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <form id="dialog-form" novalidate>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-text"></p>
+      <div id="dialog-fields"></div>
+      <p id="dialog-error" class="warning" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" id="dialog-cancel">Отмена</button>
+        <button type="submit" id="dialog-submit" class="primary"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
